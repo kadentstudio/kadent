@@ -6,7 +6,7 @@ const founders = [
     n: "01",
     name: "Angel Antón",
     role: "Fullstack · Diseño",
-    photo: "/profile_pics/angel.png",
+    photo: "/profile_pics/angel-2.png",
   },
   {
     n: "02",
