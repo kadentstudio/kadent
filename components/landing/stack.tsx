@@ -3,16 +3,17 @@ import { OrangeDot, Section } from "@/components/ui/section";
 const tech = [
   "Next.js",
   "TypeScript",
-  "React",
   "Node",
   "PostgreSQL",
   "Tailwind",
   "Prisma",
+  "Cloudflare",
+  "Laravel",
+  "Docker",
+  "Hostinger",
   "AWS",
   "Vercel",
   "Stripe",
-  "tRPC",
-  "Playwright",
 ];
 
 export function Stack() {
@@ -20,13 +21,13 @@ export function Stack() {
     <Section number="§ 04" label="Stack">
       <div className="max-w-4xl mb-16">
         <h2 className="editorial text-paper text-[clamp(2.25rem,6vw,5rem)] leading-[1.0] reveal">
-          Trabajamos con la tecnología{" "}
-          <span className="italic-soft">que sirva al producto</span>
+          Herramientas que elegimos{" "}
+          <span className="italic-soft">por una razón</span>
           <OrangeDot />
         </h2>
         <p className="mt-8 text-alabaster/70 text-lg max-w-2xl reveal">
-          Tenemos opinión fuerte sobre cuál es. El stack se decide caso por
-          caso, pero estos son nuestros defaults cuando arrancamos de cero.
+          Cada proyecto define su stack. Estos son los que usamos cuando
+          empezamos de cero — y los que recomendamos cuando hay opción.
         </p>
       </div>
 

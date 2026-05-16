@@ -210,7 +210,7 @@ body::after {
 }
 
 .marquee-track {
-  animation: marquee 60s linear infinite;
+  animation: marquee 12s linear infinite;
 }
 
 /* ───── Wordmark ribbon (hero infinite background) ───── */

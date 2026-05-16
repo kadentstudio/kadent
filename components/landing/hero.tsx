@@ -14,28 +14,28 @@ export function Hero() {
       {/* Headline + CTAs */}
       <div className="relative mx-auto w-full max-w-6xl px-6 sm:px-10 lg:px-16 flex-1 flex flex-col justify-center py-10">
         <h1 className="editorial text-paper text-[clamp(2.25rem,min(7.5vw,10vh),6.5rem)] leading-[0.95]">
-          <span className="block rise rise-1">El internet de su empresa</span>
+          <span className="block rise rise-1">Su producto digital</span>
           <span className="block rise rise-2">
-            <span className="italic-soft">cumplió</span> diez años.
+            <span className="italic-soft">dejó</span> de crecer.
           </span>
           <span className="block rise rise-3">
-            Su negocio, <span className="italic-soft">no</span>
+            Su empresa, <span className="italic-soft">no</span>
             <OrangeDot />
           </span>
         </h1>
 
         <div className="mt-7 sm:mt-10 max-w-2xl rise rise-4">
           <p className="text-alabaster/85 text-base sm:text-lg leading-relaxed">
-            Modernizamos productos web para empresas que dejaron de iterar hace
-            años. Sin parar la operación. Sin reemplazar a su equipo.
+            Llevamos su producto digital al nivel que su empresa ya alcanzó
+            — sin detener nada, sin empezar de cero.
           </p>
 
           <div className="mt-7 sm:mt-9 flex flex-col sm:flex-row sm:items-center gap-4 sm:gap-8">
             <CtaButton href="#contacto" size="default">
-              Agendar diagnóstico
+              Agendar diagnóstico gratis
             </CtaButton>
             <CtaButton href="#enfoque" variant="secondary">
-              Ver el enfoque
+              Ver cómo trabajamos
             </CtaButton>
           </div>
         </div>

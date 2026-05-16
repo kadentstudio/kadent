@@ -4,23 +4,23 @@ import { OrangeDot, Section } from "@/components/ui/section";
 const principles = [
   {
     n: "01",
-    title: "Modernizar es decidir, no rehacer",
-    body: "Auditamos primero. Cortamos código después. Lo que ya funciona se queda donde está. Lo que estorba, lo reemplazamos con criterio.",
+    title: "Primero entendemos, después tocamos código",
+    body: "Antes de cambiar nada, auditamos lo que tienen. Lo que funciona se queda. Lo que estorba, lo reemplazamos con un plan claro.",
   },
   {
     n: "02",
-    title: "Su equipo es parte del proyecto, no espectador",
-    body: "Trabajamos junto a quien va a mantener esto después. Documentamos. Hacemos pair. Nada de cajas negras ni dependencias eternas.",
+    title: "Su equipo trabaja con nosotros, no espera por nosotros",
+    body: "Involucramos a su gente desde el día uno. Documentamos todo. Cuando terminamos, su equipo puede seguir sin depender de nadie.",
   },
   {
     n: "03",
-    title: "Stack opinionado, no dogmático",
-    body: "Tenemos preferencias técnicas con razones. Si su contexto pide otra cosa, la usamos. La tecnología sirve al producto, no al revés.",
+    title: "Elegimos tecnología por su contexto, no por moda",
+    body: "Tenemos preferencias técnicas y razones para cada una. Pero si su proyecto pide otra cosa, la usamos. La herramienta sirve al producto.",
   },
   {
     n: "04",
-    title: "Performance y mantenibilidad no son extras",
-    body: "Son criterios de aceptación desde el día uno. Si el código se vuelve lento o frágil con el tiempo, fallamos.",
+    title: "Rápido y mantenible no son opcionales",
+    body: "Velocidad y calidad de código son criterios de entrega desde el primer día. Si con el tiempo se vuelve lento o frágil, fallamos.",
   },
 ];
 
@@ -29,11 +29,11 @@ export function Approach() {
     <Section id="enfoque" number="§ 02" label="Enfoque">
       <div className="max-w-4xl mb-20">
         <h2 className="editorial text-paper text-[clamp(2.25rem,6vw,5rem)] reveal">
-          Cómo <span className="italic-soft">trabajamos</span>
+          Así <span className="italic-soft">trabajamos</span>
           <OrangeDot />
         </h2>
         <p className="mt-6 text-alabaster/70 text-lg max-w-xl reveal">
-          Cuatro principios. Sin excepciones.
+          Cuatro principios. En cada proyecto, sin falta.
         </p>
       </div>
 

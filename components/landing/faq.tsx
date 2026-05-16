@@ -9,33 +9,33 @@ import { OrangeDot, Section } from "@/components/ui/section";
 const items = [
   {
     id: "operacion",
-    q: "¿Cómo empezamos sin parar la operación?",
-    a: "Auditamos lo que tienen hoy. Identificamos qué se puede modernizar sin tocar el flujo crítico. Planificamos cortes pequeños. La operación no se detiene — se va reemplazando por partes, y cada parte queda medible.",
+    q: "¿Cómo modernizan sin parar mi operación?",
+    a: "Revisamos lo que tienen hoy. Identificamos qué se puede mejorar sin tocar lo crítico. Avanzamos por fases cortas — cada una medible y sin sorpresas. Su operación sigue corriendo mientras el producto mejora por debajo.",
   },
   {
     id: "equipo",
-    q: "¿Trabajan con nuestro equipo interno, o lo reemplazan?",
-    a: "Trabajamos junto a su equipo. Documentamos. Hacemos pair. Dejamos a la gente capaz de mantener lo que entregamos. No buscamos vendor lock-in. Si quieren, después del proyecto pueden seguir solos.",
+    q: "¿Trabajan con mi equipo o lo reemplazan?",
+    a: "Trabajamos junto a su gente. Documentamos todo y hacemos sesiones en conjunto. Cuando terminamos, su equipo puede seguir solo. No buscamos que dependan de nosotros.",
   },
   {
     id: "costo",
-    q: "¿Cuánto cuesta una modernización?",
-    a: "Depende del alcance, del estado del producto, y del nivel de involucramiento de su equipo. Después del diagnóstico de 30 minutos podemos darles un rango concreto, sin compromiso de seguir con nosotros.",
+    q: "¿Cuánto cuesta?",
+    a: "Depende del alcance y del estado actual del producto. Después del diagnóstico de 30 minutos les damos un rango concreto — sin compromiso de seguir con nosotros.",
   },
   {
     id: "tiempo",
-    q: "¿Cuánto tarda un proyecto típico?",
-    a: "Las modernizaciones por fases empiezan a entregar valor en 4 a 8 semanas. Un producto nuevo de cara al cliente toma entre 3 y 6 meses para una primera versión sólida y desplegada.",
+    q: "¿Cuánto tarda un proyecto?",
+    a: "Las modernizaciones empiezan a dar resultados en 3 a 6 semanas. Un producto nuevo, entre 2 y 4 meses para una primera versión desplegada.",
   },
   {
     id: "post",
-    q: "¿Qué pasa después de entregar?",
-    a: "Pueden quedarse con el código y operarlo internamente, o seguir con nosotros como partner continuo. Las dos opciones quedan claras desde el inicio del proyecto, no como sorpresa al final.",
+    q: "¿Qué pasa cuando entregan?",
+    a: "Pueden quedarse con todo y operarlo internamente, o seguir con nosotros como equipo continuo. Las dos opciones quedan claras desde el inicio, no como sorpresa al final.",
   },
   {
     id: "geografia",
-    q: "¿Trabajan fuera de Venezuela?",
-    a: "Sí. Trabajamos remoto con clientes en LATAM, Estados Unidos y Europa. La distancia no ha sido un problema cuando el método está claro y la comunicación es asíncrona por defecto.",
+    q: "¿Trabajan con clientes fuera de Venezuela?",
+    a: "Sí. Trabajamos remoto con empresas en LATAM, Estados Unidos y Europa. Cuando el método es claro y la comunicación es ordenada, la distancia no es problema.",
   },
 ];
 
@@ -44,7 +44,7 @@ export function Faq() {
     <Section id="faq" number="§ 06" label="Preguntas frecuentes">
       <div className="max-w-4xl mb-20">
         <h2 className="editorial text-paper text-[clamp(2.25rem,6vw,5rem)] reveal">
-          Lo que suelen <span className="italic-soft">preguntarnos</span>
+          Preguntas que siempre <span className="italic-soft">salen</span>
           <OrangeDot />
         </h2>
       </div>
