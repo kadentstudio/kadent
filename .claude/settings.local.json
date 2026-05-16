@@ -9,7 +9,8 @@
       "Bash(cp 'C:\\\\Users\\\\angel\\\\kadent\\\\kadent\\\\app\\\\globals.css' 'C:\\\\Users\\\\angel\\\\kadent\\\\kadent\\\\app\\\\globals.css.kadent-backup')",
       "Bash(npx shadcn@latest init --yes --defaults)",
       "Bash(npx shadcn@latest add accordion separator --yes)",
-      "Bash(curl -s -o /dev/null -w \"Home: %{http_code}\\\\n\" http://localhost:3000/)"
+      "Bash(curl -s -o /dev/null -w \"Home: %{http_code}\\\\n\" http://localhost:3000/)",
+      "Bash(cp:*)"
     ]
   }
 }

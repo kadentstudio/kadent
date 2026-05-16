@@ -23,9 +23,35 @@ const instrumentSerif = Instrument_Serif({
 });
 
 export const metadata: Metadata = {
-  title: "Kadent Studio — Modernización de productos web. Venezuela.",
+  title: "Kadent Studio — Modernización de productos digitales",
   description:
-    "Studio de desarrollo web. Modernizamos productos digitales para empresas que dejaron de iterar hace años. Sin parar la operación. Sin reemplazar a su equipo.",
+    "Llevamos su producto digital al nivel que su empresa ya alcanzó. Modernizamos su web, portal o sistema sin detener la operación y sin empezar de cero.",
+  keywords: [
+    "modernización web",
+    "desarrollo web",
+    "replatforming",
+    "producto digital",
+    "Venezuela",
+    "LATAM",
+    "Kadent Studio",
+  ],
+  authors: [{ name: "Kadent Studio" }],
+  openGraph: {
+    title: "Kadent Studio — Modernización de productos digitales",
+    description:
+      "Llevamos su producto digital al nivel que su empresa ya alcanzó. Sin detener nada, sin empezar de cero.",
+    url: "https://kadentstudio.com",
+    siteName: "Kadent Studio",
+    locale: "es_VE",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Kadent Studio — Modernización de productos digitales",
+    description:
+      "Llevamos su producto digital al nivel que su empresa ya alcanzó. Sin detener nada, sin empezar de cero.",
+  },
+  metadataBase: new URL("https://kadentstudio.com"),
 };
 
 export default function RootLayout({
