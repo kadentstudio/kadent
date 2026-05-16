@@ -1,0 +1,335 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #0e1116;
+  --color-ink-2: #14181f;
+  --color-blaze: #fb590e;
+  --color-blaze-dim: #c8470c;
+  --color-cerulean: #1c6e8c;
+  --color-paper: #ffffff;
+  --color-alabaster: #ebeaea;
+
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-mono);
+  --font-display: var(--font-display);
+
+  --ease-editorial: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* ───── Base ───── */
+
+html,
+body {
+  background-color: var(--color-ink);
+  color: var(--color-paper);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-feature-settings: "ss01", "cv11";
+}
+
+::selection {
+  background-color: var(--color-blaze);
+  color: var(--color-ink);
+}
+
+/* ───── Film grain overlay (fixed, on top of everything except modals) ───── */
+
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 100;
+  opacity: 0.05;
+  mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml;utf8,<svg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.4 0'/></filter><rect width='100%25' height='100%25' filter='url(%23n)'/></svg>");
+  background-size: 160px 160px;
+}
+
+/* ───── Editorial display utility ───── */
+
+.font-display {
+  font-family: var(--font-display), "Times New Roman", serif;
+  font-feature-settings: "liga", "dlig", "ss01";
+}
+
+.editorial {
+  font-family: var(--font-display), serif;
+  font-weight: 400;
+  letter-spacing: -0.02em;
+  line-height: 0.95;
+}
+
+.italic-soft {
+  font-family: var(--font-display), serif;
+  font-style: italic;
+  letter-spacing: -0.01em;
+}
+
+/* ───── The orange dot — brand signature ───── */
+
+.dot::after {
+  content: ".";
+  color: var(--color-blaze);
+  display: inline-block;
+  margin-left: -0.02em;
+}
+
+/* ───── Hero load-in animation (staggered) ───── */
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+    filter: blur(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+    filter: blur(0);
+  }
+}
+
+.rise {
+  animation: rise 900ms var(--ease-editorial) both;
+}
+
+.rise-1 {
+  animation: rise 900ms var(--ease-editorial) both;
+  animation-delay: 80ms;
+}
+.rise-2 {
+  animation: rise 900ms var(--ease-editorial) both;
+  animation-delay: 220ms;
+}
+.rise-3 {
+  animation: rise 900ms var(--ease-editorial) both;
+  animation-delay: 360ms;
+}
+.rise-4 {
+  animation: rise 900ms var(--ease-editorial) both;
+  animation-delay: 500ms;
+}
+.rise-5 {
+  animation: rise 900ms var(--ease-editorial) both;
+  animation-delay: 640ms;
+}
+
+/* ───── Scroll-driven reveal (modern browsers) ───── */
+
+@supports (animation-timeline: view()) {
+  .reveal {
+    opacity: 0;
+    transform: translateY(28px);
+    animation: reveal-up linear both;
+    animation-timeline: view();
+    animation-range: entry 0% cover 25%;
+  }
+
+  .reveal-soft {
+    opacity: 0;
+    animation: reveal-fade linear both;
+    animation-timeline: view();
+    animation-range: entry 0% cover 30%;
+  }
+}
+
+@keyframes reveal-up {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes reveal-fade {
+  to {
+    opacity: 1;
+  }
+}
+
+/* ───── Mono labels ───── */
+
+.label-mono {
+  font-family: var(--font-mono), monospace;
+  font-size: 0.7rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  font-weight: 500;
+}
+
+/* ───── Wordmark watermark slow drift ───── */
+
+@keyframes drift {
+  0%,
+  100% {
+    transform: translateX(0) translateY(0);
+  }
+  50% {
+    transform: translateX(-1.5%) translateY(0.5%);
+  }
+}
+
+.drift {
+  animation: drift 24s ease-in-out infinite;
+}
+
+/* ───── Reduced motion ───── */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-delay: 0ms !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* ───── Marquee for stack ───── */
+
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.marquee-track {
+  animation: marquee 60s linear infinite;
+}
+
+/* ───── Wordmark ribbon (hero infinite background) ───── */
+
+@keyframes ribbon-left {
+  from {
+    background-position-x: 0;
+  }
+  to {
+    background-position-x: calc(var(--tile-w) * -1);
+  }
+}
+
+@keyframes ribbon-right {
+  from {
+    background-position-x: 0;
+  }
+  to {
+    background-position-x: var(--tile-w);
+  }
+}
+
+.ribbon-row {
+  background-repeat: repeat-x;
+  background-size: var(--tile-w) auto;
+  background-position-y: 50%;
+  animation: var(--ribbon-anim) var(--ribbon-dur) linear infinite;
+  will-change: background-position;
+  position: relative;
+}
+
+/* Hairline separator between bands so the alternation reads as a deliberate pattern */
+.ribbon-row + .ribbon-row {
+  box-shadow: inset 0 1px 0 rgba(14, 17, 22, 0.15);
+}
+
+/* ───── Hover line for service cards ───── */
+
+.service-card {
+  position: relative;
+  transition: background-color 400ms var(--ease-editorial);
+}
+
+.service-card::before {
+  content: "";
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 2px;
+  background-color: var(--color-blaze);
+  transform: scaleY(0);
+  transform-origin: top;
+  transition: transform 400ms var(--ease-editorial);
+}
+
+.service-card:hover {
+  background-color: rgba(255, 255, 255, 0.02);
+}
+
+.service-card:hover::before {
+  transform: scaleY(1);
+}
+
+/* ───── FAQ open state ───── */
+
+details[open] > summary .faq-plus {
+  transform: rotate(45deg);
+  color: var(--color-blaze);
+}
+
+details > summary {
+  list-style: none;
+}
+
+details > summary::-webkit-details-marker {
+  display: none;
+}
+
+/* ───── Nav link underline ───── */
+
+.nav-link {
+  position: relative;
+}
+
+.nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 100%;
+  height: 1px;
+  background-color: var(--color-blaze);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 350ms var(--ease-editorial);
+}
+
+.nav-link:hover::after {
+  transform: scaleX(1);
+}
+
+/* ───── Button arrow ───── */
+
+.btn-arrow {
+  display: inline-block;
+  transition: transform 280ms var(--ease-editorial);
+}
+
+.btn-primary:hover .btn-arrow {
+  transform: translateX(4px);
+}
+
+/* ───── Section number (counter) ───── */
+
+.section-meta {
+  font-family: var(--font-mono), monospace;
+  font-size: 0.7rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--color-cerulean);
+}
+
+/* ───── Asterisk separator ───── */
+
+.brand-dot {
+  color: var(--color-blaze);
+}
