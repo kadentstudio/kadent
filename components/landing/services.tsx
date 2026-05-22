@@ -5,7 +5,7 @@ const services = [
   {
     n: "01",
     title: "Replatforming",
-    body: "Migramos productos web heredados a stacks modernos sin parar la operación. Auditoría, plan de cortes, ejecución por fases medibles.",
+    body: "Actualizamos sistemas web antiguos a tecnología moderna sin interrumpir el servicio. Analizamos, planificamos y hacemos los cambios paso a paso para que todo siga funcionando correctamente.",
     for: "Para productos que llevan años acumulando deuda técnica.",
   },
   {
